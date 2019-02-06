@@ -1,5 +1,7 @@
 Welcome to the broquest-2 wiki!
 
+Our discord chat is [here](https://discord.gg/GGBmngU).
+
 If I understand GitHub correctly, we can use this GitHub Wiki for organizing worldbuilding lore and concepts and stuff.
 
 # Project Development
